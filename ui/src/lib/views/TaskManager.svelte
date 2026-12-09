@@ -353,8 +353,10 @@
   </div>
 
   <!-- Process table -->
-  <div class="border-line bg-surface flex-1 overflow-hidden rounded-xl border">
-    <div class="h-full overflow-y-auto">
+  <div
+    class="border-line bg-surface flex min-h-0 flex-1 flex-col overflow-hidden rounded-xl border"
+  >
+    <div class="min-h-0 flex-1 overflow-y-auto">
       <table class="w-full text-sm">
         <thead
           class="bg-elevated text-faint sticky top-0 z-10 text-left text-xs"

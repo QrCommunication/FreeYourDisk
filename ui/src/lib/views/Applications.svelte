@@ -273,7 +273,7 @@
       </section>
     {/if}
     <ul
-      class="divide-line border-line bg-surface flex-1 divide-y overflow-y-auto rounded-xl border"
+      class="divide-line border-line bg-surface flex min-h-0 flex-1 divide-y overflow-y-auto rounded-xl border"
     >
       {#each displayed as app (app.id)}
         {@const upd = updateIds.has(app.id)}
